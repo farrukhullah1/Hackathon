@@ -1,0 +1,216 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* NAV */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #fff;
+  position: relative;
+  z-index: 10;
+}
+
+.logo img {
+  height: 32px;
+}
+
+.nav-links a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #000;
+  font-size: 14px;
+  font-weight: bold;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.location-btn {
+  background: #ff2b85;
+  color: #fff;
+  border: none;
+  padding: 15px 20px 15px 20px;
+  border-radius: 24px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
+.search i {
+  font-size: 20px;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.bg-video__content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  z-index: -2;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  z-index: -1;
+}
+
+.hero-content {
+  position: relative;
+  color: #fff;
+  padding-left: 60px;
+}
+
+.hero-content h1 {
+  font-size: 80px;
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+.content p {
+  font-size: 40px;
+  font-weight: bolder;
+  padding: 80px 0 0 80px;
+  margin-bottom: 50px;
+  font-family: popins;
+}
+
+
+
+
+.delivery-section {
+  padding: 90px 0;
+  background: #fff;
+}
+
+.delivery-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 70px;
+  padding: 0 40px;
+}
+
+/* LEFT SIDE */
+.delivery-image-box {
+  flex: 1;
+  background: #fff;
+  border-radius: 8px;
+  height: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.delivery-image-box img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* RIGHT SIDE */
+.delivery-content {
+  flex: 1;
+}
+
+.delivery-content h2 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.delivery-content p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #333;
+  margin-bottom: 30px;
+  font-family: poppins;
+  max-width: 520px;
+}
+
+.about-btn {
+  background: #e21b70;
+  color: #fff;
+  border: none;
+  padding: 14px 34px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
+.convenience-section {
+  padding: 90px 0;
+  background: #fff;
+}
+
+.convenience-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  padding: 0 40px;
+}
+
+/* LEFT */
+.convenience-content {
+  flex: 1;
+}
+
+.convenience-content h2 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.convenience-content p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #333;
+  max-width: 480px;
+  margin-bottom: 30px;
+  font-family: poppins;
+}
+
+.store-buttons {
+  display: flex;
+  gap: 14px;
+}
+
+.store-buttons img {
+  height: 44px;
+  cursor: pointer;
+}
+
+/* RIGHT */
+.convenience-image {
+  flex: 1;
+}
+
+.convenience-image img {
+  width: 100%;
+  border-radius: 4px;
+}

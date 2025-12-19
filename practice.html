@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foodpanda Video Hero</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* NAV */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #fff;
+  position: relative;
+  z-index: 10;
+}
+
+.logo img {
+  height: 32px;
+}
+
+.nav-links a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #000;
+  font-size: 14px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.location-btn {
+  background: #e21b70;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 24px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.bg-video__content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  z-index: -2;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  z-index: -1;
+}
+
+.hero-content {
+  position: relative;
+  color: #fff;
+  padding-left: 60px;
+}
+
+.hero-content h1 {
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+</style>
+<body>
+
+  <!-- NAV -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="logo.png" alt="Foodpanda Logo">
+    </div>
+
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Newsroom</a>
+      <a href="#">Partners</a>
+      <a href="#">panda ads</a>
+      <a href="#">Contact</a>
+      <a href="#">Careers</a>
+    </nav>
+
+    <div class="nav-right">
+      <button class="location-btn">Choose location</button>
+      <span class="search">🔍</span>
+    </div>
+  </header>
+
+  <!-- HERO WITH VIDEO BACKGROUND -->
+  <section class="hero">
+        <video poster="https://www.foodpanda.com/wp-content/uploads/2025/04/fp-home-video-poster.webp" data-lazy-type="video" data-poster="https://www.foodpanda.com/wp-content/uploads/2025/04/fp-home-video-poster.webp" class="bg-video__content" autoplay muted="" loop=""><source class="lazy lazy-hidden lazy lazy-hidden" src="https://player.vimeo.com/progressive_redirect/playback/887673049/rendition/720p/file.mp4?loc=external&amp;log_user=0&amp;signature=01e93bdd482c18d9e437c0cfc867ddf242690ae4e9819149a92bd5c8046f8e7e" type="video/mp4" ></video>
+
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <h1>food <br> and groceries <br> in a tap</h1>
+    </div>
+  </section>
+
+</body>
+</html>
