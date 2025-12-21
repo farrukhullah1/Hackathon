@@ -3,129 +3,117 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Foodpanda Video Hero</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<style>
+  <title>We Love What We Do</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
     * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
-}
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
 
-/* NAV */
-.navbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 15px 40px;
-  background: #fff;
-  position: relative;
-  z-index: 10;
-}
+    body {
+      color: #1f1f1f;
+    }
 
-.logo img {
-  height: 32px;
-}
+    /* SECTION */
+    .culture-section {
+      max-width: 1200px;
+      margin: 100px auto;
+      padding: 0 40px;
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
 
-.nav-links a {
-  margin: 0 12px;
-  text-decoration: none;
-  color: #000;
-  font-size: 14px;
-}
+    /* TEXT */
+    .culture-text h1 {
+      font-size: 42px;
+      font-weight: 700;
+      color: #ff2b85;
+      margin-bottom: 20px;
+    }
 
-.nav-right {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
+    .culture-text p {
+      font-size: 16px;
+      line-height: 1.7;
+      color: #2f2f2f;
+      max-width: 520px;
+    }
 
-.location-btn {
-  background: #e21b70;
-  color: #fff;
-  border: none;
-  padding: 10px 16px;
-  border-radius: 24px;
-  cursor: pointer;
-  font-size: 14px;
-}
+    /* BUTTON */
+    .cta-btn {
+      margin-top: 30px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 26px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #ffffff;
+      background-color: #ff2b85;
+      border-radius: 30px;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
 
-/* HERO */
-.hero {
-  position: relative;
-  height: 90vh;
-  display: flex;
-  align-items: center;
-  overflow: hidden;
-}
+    .cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(255, 43, 133, 0.25);
+    }
 
-.bg-video__content {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  min-width: 100%;
-  min-height: 100%;
-  transform: translate(-50%, -50%);
-  object-fit: cover;
-  z-index: -2;
-}
+    /* IMAGE */
+    .culture-image img {
+      width: 100%;
+      border-radius: 24px;
+      object-fit: cover;
+    }
 
-.hero-overlay {
-  position: absolute;
-  inset: 0;
-  background: rgba(0,0,0,0.45);
-  z-index: -1;
-}
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .culture-section {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
 
-.hero-content {
-  position: relative;
-  color: #fff;
-  padding-left: 60px;
-}
-
-.hero-content h1 {
-  font-size: 52px;
-  font-weight: 800;
-  line-height: 1.1;
-}
-
-</style>
+      .culture-text h1 {
+        font-size: 34px;
+      }
+    }
+  </style>
+</head>
 <body>
 
-  <!-- NAV -->
-  <header class="navbar">
-    <div class="logo">
-      <img src="logo.png" alt="Foodpanda Logo">
+  <section class="culture-section">
+    
+    <!-- LEFT CONTENT -->
+    <div class="culture-text">
+      <h1>We love what we do</h1>
+      <p>
+        foodpanda is the largest food and grocery delivery platform in Asia,
+        outside of China. Operating in more than 400 cities across 11 markets,
+        we continue to expand and grow in our core food delivery business, as
+        well as in new verticals like grocery deliveries, with a strong tech
+        infrastructure at our core. From our restaurant-partners, cloud kitchens
+        and cloud grocery stores — foodpanda is just one tap away, getting
+        everything you need into your hands quickly and conveniently!
+      </p>
+
+      <a href="#" class="cta-btn">
+        🐼 FIND OUT MORE
+      </a>
     </div>
 
-    <nav class="nav-links">
-      <a href="#">Home</a>
-      <a href="#">About</a>
-      <a href="#">Newsroom</a>
-      <a href="#">Partners</a>
-      <a href="#">panda ads</a>
-      <a href="#">Contact</a>
-      <a href="#">Careers</a>
-    </nav>
-
-    <div class="nav-right">
-      <button class="location-btn">Choose location</button>
-      <span class="search">🔍</span>
+    <!-- RIGHT IMAGE -->
+    <div class="culture-image">
+      <img src="7.PNG" alt="Foodpanda team culture">
     </div>
-  </header>
 
-  <!-- HERO WITH VIDEO BACKGROUND -->
-  <section class="hero">
-        <video poster="https://www.foodpanda.com/wp-content/uploads/2025/04/fp-home-video-poster.webp" data-lazy-type="video" data-poster="https://www.foodpanda.com/wp-content/uploads/2025/04/fp-home-video-poster.webp" class="bg-video__content" autoplay muted="" loop=""><source class="lazy lazy-hidden lazy lazy-hidden" src="https://player.vimeo.com/progressive_redirect/playback/887673049/rendition/720p/file.mp4?loc=external&amp;log_user=0&amp;signature=01e93bdd482c18d9e437c0cfc867ddf242690ae4e9819149a92bd5c8046f8e7e" type="video/mp4" ></video>
-
-
-    <div class="hero-overlay"></div>
-
-    <div class="hero-content">
-      <h1>food <br> and groceries <br> in a tap</h1>
-    </div>
   </section>
 
 </body>

@@ -1,76 +1,113 @@
 ## 🔗 Live Demo
-👉 https://your-site-name.netlify.app
+👉 https://quiet-froyo-822463.netlify.app/
 
+🍔 Foodpanda Website Clone
 
-🚀 Landing Page – Hackathon Project
+HTML & CSS – Fully Responsive Assignment
 
-This project is a responsive landing page created as part of my first hackathon.
-The goal was to design a clean, modern, and mobile-friendly landing page using core front-end technologies.
+This project is a responsive clone of the Foodpanda landing page, created as part of a web development assignment.
+The project focuses on UI layout, responsiveness, and clean code practices using pure HTML and CSS.
 
-🛠️ Technologies Used
+🔥 Project Highlights
+
+🎯 Pixel-perfect layout inspired by Foodpanda
+
+📱 Fully responsive on Mobile, Tablet & Desktop
+
+🧱 Modern layout using Flexbox
+
+🎨 Clean UI with Google Fonts
+
+⚡ Optimized for performance
+
+❌ No JavaScript (HTML & CSS only)
+
+🛠️ Tech Stack
 
 HTML5
 
 CSS3
 
-Media Queries (for responsiveness)
+Flexbox
 
-Git & GitHub (version control)
+Media Queries
 
-📱 Responsive Design
+Google Fonts
 
-Optimized for smartphones
-
-Layout adjusts using CSS media queries
-
-Clean UI with proper spacing and typography
-
-🎯 Features
-
-Hero section
-
-Responsive navigation bar
-
-Content sections
-
-Footer section
-
-Mobile-first design approach
-
-📂 Project Structure
-/project-folder
-│── index.html
-│── style.css
-│── assets/
-│   ├── images
-│   └── icons
+📐 Responsive Design
+Device	Width
+Desktop	≥ 1024px
+Tablet	768px – 1023px
+Mobile	≤ 480px
+📂 Folder Structure
+foodpanda-website/
+│
+├── index.html
+├── css/
+│   └── style.css
+├── assets/
+│   ├── images/
+│   └── icons/
 └── README.md
 
-🚀 How to Run the Project
+🌐 Live Demo
 
-Clone the repository:
+🔗 Netlify Live URL:
+👉 https://your-project-name.netlify.app
 
-git clone <repository-url>
+(Replace this link with your actual Netlify URL)
+
+🚀 How to Run Locally
+
+Clone the repository
+
+git clone https://github.com/your-username/foodpanda-website.git
 
 
-Open index.html in your browser.
+Open the project folder
 
-🏁 Hackathon Note
+Run index.html in your browser
 
-This project was built under time constraints during a hackathon to demonstrate:
+🎓 What I Learned
 
-Responsive layout skills
+Creating real-world responsive layouts
 
-Clean HTML & CSS structure
+Using Flexbox efficiently
 
-Basic GitHub workflow
+Writing clean and maintainable CSS
 
-🙌 Acknowledgment
+Designing mobile-first layouts
 
-This is my first hackathon project, and it helped me improve my understanding of:
+Deploying projects on Netlify
 
-Media queries
+🧠 Challenges Faced
 
-Responsive design
+Making the layout responsive for small screens
 
-Real-world front-end development
+Maintaining spacing consistency
+
+Image and section alignment
+
+📌 Future Enhancements
+
+Add JavaScript for dynamic features
+
+Improve animations and transitions
+
+Convert to React or Next.js
+
+Add backend for real data
+
+👨‍💻 Author
+
+Farrukh Ullah
+Web & App Development Student
+
+📧 GitHub: https://github.com/your-username
+
+🌐 Portfolio: (optional)
+
+📄 Disclaimer
+
+This project is created for educational purposes only.
+All design inspiration belongs to Foodpanda.
