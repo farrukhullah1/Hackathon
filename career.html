@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Foodpanda Navbar</title>
+  <title>Foodpanda | Career</title>
 
   <!-- Google Font -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -245,11 +245,159 @@
   font-size: 20px;
   cursor: pointer;
 }
+
+/* Media Query section */
+/* =========================
+   TABLET (≤1024px)
+========================= */
+@media (max-width: 1024px) {
+
+  .navbar {
+    padding: 0 20px;
+  }
+
+  .culture-section {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin: 70px auto;
+  }
+
+  .culture-text h1 {
+    font-size: 36px;
+  }
+
+  .content h3 {
+    font-size: 28px;
+    padding: 80px 20px 30px;
+  }
+
+  .content p {
+    padding: 0 30px 40px;
+    font-size: 16px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+}
+
+/* =========================
+   MOBILE (≤768px)
+========================= */
+@media (max-width: 768px) {
+
+  .navbar {
+    flex-direction: column; /* vertical stacking */
+    align-items: flex-start;
+    height: auto; /* auto height for mobile */
+    padding: 15px 20px;
+  }
+
+  .nav-menu {
+    display: flex; /* show menu on mobile */
+    flex-direction: column; /* vertical menu */
+    width: 100%;
+    gap: 10px;
+  }
+
+  .nav-item {
+    width: 100%;
+  }
+
+  .nav-right {
+    margin-top: 10px; /* spacing below menu */
+    width: 100%;
+  }
+
+  /* Hero Image */
+  body > div img {
+    width: 100%;
+    height: auto;
+  }
+
+  /* Content Section */
+  .content h3 {
+    font-size: 22px;
+    padding: 60px 15px 25px;
+  }
+
+  .content p {
+    padding: 0 15px 30px;
+    font-size: 15px;
+  }
+
+  /* Culture Section */
+  .culture-section {
+    padding: 0 20px;
+  }
+
+  .culture-text h1 {
+    font-size: 28px;
+  }
+
+  .culture-text p {
+    font-size: 15px;
+  }
+
+  .cta-btn {
+    padding: 12px 22px;
+    font-size: 13px;
+  }
+
+  /* Footer */
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .social-icons {
+    margin-top: 10px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .scroll-top {
+    right: 15px;
+    bottom: 15px;
+    width: 40px;
+    height: 40px;
+  }
+}
+
+/* =========================
+   SMALL PHONES (≤480px)
+========================= */
+@media (max-width: 480px) {
+
+  .logo img {
+    height: 26px;
+  }
+
+  .culture-text h1 {
+    font-size: 24px;
+  }
+
+  .content h3 {
+    font-size: 20px;
+  }
+
+  .cta-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
   </style>
 </head>
 <body>
 
-  <header class="navbar">
+<header>
+  <div class="navbar">
     <!-- Logo -->
     <div class="logo">
       <img src="./assets/logo.png" alt="foodpanda">
@@ -268,7 +416,9 @@
     <div class="nav-right">
       Saved jobs <span>⭐</span>
     </div>
-  </header>
+  </div>
+</header>
+
 
 
 

@@ -1,5 +1,5 @@
 ## 🔗 Live Demo
-👉 https://quiet-froyo-822463.netlify.app/
+👉 https://dainty-mermaid-7b54a8.netlify.app/
 
 🍔 Foodpanda Website Clone
 
