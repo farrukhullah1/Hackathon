@@ -77,6 +77,112 @@
         }
 
        
+    /* HERO SECTION */
+    .fp-ads-hero {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      background-image: url('./assets/foodpanda-panda-ads.webp');
+      background-size: cover;
+      background-position: center right;
+      background-repeat: no-repeat;
+      overflow: hidden;
+    }
+
+    /* LEFT DARK OVERLAY */
+    .fp-ads-hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        90deg,
+        rgba(0,0,0,0.9) 0%,
+        rgba(0,0,0,0.75) 30%,
+        rgba(0,0,0,0.45) 50%,
+        rgba(0,0,0,0.15) 65%,
+        rgba(0,0,0,0) 80%
+      );
+      z-index: 1;
+    }
+
+    /* CONTENT */
+    .fp-ads-content {
+      position: absolute;
+      z-index: 2;
+      top: 50%;
+      left: 6%;
+      transform: translateY(-50%);
+      max-width: 560px;
+      color: #ffffff;
+    }
+
+    .fp-ads-content h1 {
+      font-size: 3.9rem;
+      font-weight: 700;
+      line-height: 1.1;
+      margin-bottom: 1.5rem;
+    }
+
+    .fp-ads-content p {
+      font-size: 1.05rem;
+      line-height: 1.6;
+      margin-bottom: 2rem;
+      color: #f1f1f1;
+    }
+
+    /* CTA BUTTON */
+    .fp-ads-btn {
+      display: inline-block;
+      padding: 0.85rem 2.2rem;
+      background-color: #ffffff;
+      color: #ff2b85;
+      font-size: 1rem;
+      font-weight: 600;
+      border-radius: 999px;
+      text-decoration: none;
+    }
+
+    .fp-ads-btn:hover {
+      background-color: #f3f3f3;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 1024px) {
+      .fp-ads-content h1 {
+        font-size: 3.1rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .fp-ads-hero {
+        height: 75vh;
+        background-position: center;
+      }
+
+      .fp-ads-content {
+        left: 5%;
+        max-width: 90%;
+      }
+
+      .fp-ads-content h1 {
+        font-size: 2.4rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .fp-ads-hero {
+        height: 65vh;
+      }
+
+      .fp-ads-content h1 {
+        font-size: 2rem;
+      }
+
+      .fp-ads-btn {
+        width: 100%;
+        text-align: center;
+      }
+    }
 
 
 
@@ -599,9 +705,16 @@
     </nav>
 </header>
 
-<div>
-    <img src="./assets/panda-img.PNG" alt="">
-  </div>
+  <section class="fp-ads-hero">
+    <div class="fp-ads-content">
+      <h1>Reach millions<br>with panda ads</h1>
+      <p>
+        Advertise with foodpanda and connect with millions of
+        ready-to-shop customers within and beyond the foodpanda app.
+      </p>
+      <a href="./contact.html" class="fp-ads-btn">Get in touch</a>
+    </div>
+  </section>
 
 
   <section class="metrics-section">

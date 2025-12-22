@@ -75,6 +75,114 @@
   font-size: 20px;
 }
 
+    /* PARTNER HERO (EXACT IMAGE MATCH) */
+    .fp-partner-hero {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      background-image: url('./assets/join-panda-partner-to-grow-restaurant-sales.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      overflow: hidden;
+    }
+
+    /* LEFT DARK GRADIENT OVERLAY */
+    .fp-partner-hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.5) 0%,
+        rgba(0, 0, 0, 0.35) 35%,
+        rgba(0, 0, 0, 0.15) 55%,
+        rgba(0, 0, 0, 0) 75%
+      );
+    }
+
+    /* CONTENT WRAPPER */
+    .fp-partner-content {
+      position: absolute;
+      z-index: 2;
+      left: 6%;
+      top: 50%;
+      transform: translateY(-50%);
+      max-width: 640px;
+      color: #ffffff;
+    }
+
+    .fp-partner-content h1 {
+      font-size: 3.8rem;
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 2rem;
+    }
+
+    /* CTA BUTTON */
+    .fp-partner-btn {
+      display: inline-block;
+      padding: 0.95rem 2.6rem;
+      background-color: #ff2b85;
+      color: #ffffff;
+      font-size: 1.05rem;
+      font-weight: 600;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: background 0.2s ease;
+    }
+
+    .fp-partner-btn:hover {
+      background-color: #e02173;
+    }
+
+    /* RESPONSIVE — TABLET */
+    @media (max-width: 1024px) {
+      .fp-partner-content h1 {
+        font-size: 3rem;
+      }
+    }
+
+    /* RESPONSIVE — MOBILE */
+    @media (max-width: 768px) {
+      .fp-partner-hero {
+        height: 75vh;
+      }
+
+      .fp-partner-content {
+        left: 5%;
+        max-width: 90%;
+      }
+
+      .fp-partner-content h1 {
+        font-size: 2.4rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .fp-partner-hero {
+        height: 65vh;
+      }
+
+      .fp-partner-content h1 {
+        font-size: 2rem;
+      }
+
+      .fp-partner-btn {
+        width: 100%;
+        text-align: center;
+      }
+    }
+
+
+
+    .wrapper {
+  max-width: 1400px;
+  margin: auto;
+}
+
+
+
 .content h1,
 .content p {
   text-align: center;
@@ -500,10 +608,17 @@
     </div>
   </header>
 
+<section class="fp-partner-hero">
+    <div class="fp-partner-content">
+      <h1>Get more orders with<br>foodpanda</h1>
+      <a href="#" class="fp-partner-btn">Become a Partner!</a>
+    </div>
+  </section>
 
-  <div>
-    <img src="./assets/partner-img.PNG" alt="">
-  </div>
+  <div class="wrapper">
+  <!-- all sections inside -->
+
+
 
 <section>
   <div class="content">
@@ -589,7 +704,7 @@
 </section>
 
 
-
+</div>
 
 
 

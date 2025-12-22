@@ -75,7 +75,87 @@
   font-size: 20px;
 }
 
+/* CONTACT HERO */
+.fp-contact-hero {
+position: relative;
+width: 100%;
+height: 60vh;
+background-image: url('./assets/fp-contact.webp');
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+overflow: hidden;
+}
 
+
+/* LEFT DARK OVERLAY */
+.fp-contact-hero::before {
+content: "";
+position: absolute;
+inset: 0;
+background: linear-gradient(
+90deg,
+rgba(0,0,0,0.55) 0%,
+rgba(0,0,0,0.35) 30%,
+rgba(0,0,0,0.15) 55%,
+rgba(0,0,0,0) 75%
+);
+z-index: 1;
+}
+
+
+/* CONTENT */
+.fp-contact-content {
+position: absolute;
+z-index: 2;
+left: 6%;
+top: 70%;
+transform: translateY(-50%);
+color: #ffffff;
+}
+
+
+.fp-contact-content h1 {
+font-size: 3.8rem;
+font-weight: 700;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+.fp-contact-content h1 {
+font-size: 3rem;
+}
+}
+
+
+@media (max-width: 768px) {
+.fp-contact-hero {
+height: 50vh;
+}
+
+
+.fp-contact-content {
+left: 5%;
+}
+
+
+.fp-contact-content h1 {
+font-size: 2.4rem;
+}
+}
+
+
+@media (max-width: 480px) {
+.fp-contact-hero {
+height: 45vh;
+}
+
+
+.fp-contact-content h1 {
+font-size: 2rem;
+}
+}
 
 .main {
   margin: 0;
@@ -420,10 +500,11 @@ button:hover {
     </div>
   </header>
 
-
-  <div>
-    <img src="./assets/contact-img.PNG" alt="">
-  </div>
+<section class="fp-contact-hero">
+<div class="fp-contact-content">
+<h1>Contact us</h1>
+</div>
+</section>
 
 <section class="main">
   

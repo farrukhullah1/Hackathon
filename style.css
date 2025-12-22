@@ -91,6 +91,12 @@
   line-height: 1.1;
 }
 
+.wrapper {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+
 .content p {
   font-size: 40px;
   font-weight: bolder;

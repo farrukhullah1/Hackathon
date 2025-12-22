@@ -1,5 +1,5 @@
 ## 🔗 Live Demo
-👉 https://dainty-mermaid-7b54a8.netlify.app/
+👉 https://lively-pika-23016a.netlify.app/
 
 🍔 Foodpanda Website Clone
 

@@ -83,6 +83,81 @@ body p {
   font-size: 20px;
 }
 
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #ffffff;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      background: url('./assets/about-foodpanda.webp') center center / cover no-repeat;
+    }
+
+    /* DARK OVERLAY */
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.35);
+    }
+
+    /* TEXT CONTENT */
+    .hero-content {
+      position: absolute;
+      left: 6%;
+      bottom: 18%;
+      z-index: 2;
+      color: #ffffff;
+      max-width: 600px;
+    }
+
+    .hero-content h1 {
+      font-size: 4.2rem;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 1024px) {
+      .hero-content h1 {
+        font-size: 3.2rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        height: 70vh;
+      }
+
+      .hero-content {
+        left: 5%;
+        bottom: 12%;
+      }
+
+      .hero-content h1 {
+        font-size: 2.6rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero {
+        height: 60vh;
+      }
+
+      .hero-content h1 {
+        font-size: 2.1rem;
+      }
+    }
+
 .content {
   padding-left: 80px;
   margin-bottom: 80px;
@@ -231,6 +306,16 @@ h1 {
 
 
 
+.wrapper {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+@media (max-width: 600px) {
+  .wrapper {
+    padding: 0;
+  }
+}
 
 
 
@@ -462,11 +547,12 @@ h1 {
       <span class="search"><i class="fa-solid fa-magnifying-glass"></i></span>
     </div>
   </header>
+ 
+   <main class="wrapper">
 
-
-  <section>
-    <div>
-      <img src="./assets/about-img.PNG" alt="">
+<section class="hero">
+    <div class="hero-content">
+      <h1>About<br>foodpanda</h1>
     </div>
   </section>
 
@@ -593,7 +679,7 @@ h1 {
 
 
 
-
+</main>
   
 <footer class="site-footer">
   <div class="footer-container">
